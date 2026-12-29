@@ -1,0 +1,86 @@
+{
+  "top": {
+    "name": "Blue Heron Strategy",
+    "menu": "Contact",
+    "headline": "Strategic communications for technology companies"
+  },
+  "intro": {
+    "lead": "I’ve spent my career helping technology companies articulate their business and technology strategies in ways that resonate with customers, employees and the broader market.",
+    "about": "I’m Laura Kempke, founder of Blue Heron Strategy, with extensive experience leading global communications teams and advising technology executives. I believe effective communications starts with a genuine understanding of the technology, the business behind it and the people it serves. My background spans established enterprise software companies, emerging technology businesses and global tech communities."
+  },
+  "expertise": {
+    "title": "Expertise",
+    "items": [
+      {
+        "name": "Corporate communications strategy",
+        "description": "Integrated communications strategies grounded in business objectives, including program development, organizational structure, agency management and measurement"
+      },
+      {
+        "name": "Messaging and positioning",
+        "description": "Corporate and product narratives that articulate competitive differentiation, explain complex technologies and establish relevance in evolving markets"
+      },
+      {
+        "name": "Public relations and reputation",
+        "description": "Media relations strategy, company and product launches, reputation management and communications around significant business milestones"
+      },
+      {
+        "name": "Executive communications and thought leadership",
+        "description": "Executive positioning, speeches and keynotes, bylined articles, social media strategy, media preparation and coaching"
+      },
+      {
+        "name": "Analyst relations",
+        "description": "Analyst relations strategy, program development, executive preparation and communications supporting ongoing analyst strategies and major reports"
+      },
+      {
+        "name": "Internal and change communications",
+        "description": "Employee communications that build understanding of business strategy and maintain confidence through acquisitions, leadership transitions and organizational change"
+      },
+      {
+        "name": "Content strategy and development",
+        "description": "Original research, industry reports, customer storytelling and editorial programs that build market credibility"
+      }
+    ]
+  },
+  "experience": {
+    "title": "Leadership experience",
+    "items": [
+      {
+        "company": "Sitecore",
+        "role": "Vice President, Corporate Communications"
+      },
+      {
+        "company": "Acquia",
+        "role": "Vice President, Communications and Content"
+      },
+      {
+        "company": "The Linux Foundation",
+        "role": "Vice President, Communications"
+      },
+      {
+        "company": "LaunchSquad",
+        "role": "Vice President"
+      },
+      {
+        "company": "MSL (Publicis Groupe)",
+        "role": "Senior Vice President"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "email": "laura@blueheronstrategyllc.com",
+    "email_button": "Email",
+    "copy_button": "Copy address",
+    "copied": "Copied",
+    "linkedin_text": "Laura Kempke on LinkedIn",
+    "linkedin_url": "https://www.linkedin.com/in/laurakempke/"
+  },
+  "bottom": {
+    "note": "All company names and trademarks are the property of their respective owners. References to past employers describe professional experience only and do not imply endorsement.",
+    "company": "Blue Heron Strategy LLC"
+  },
+  "search": {
+    "title": "Blue Heron Strategy",
+    "description": "Strategic communications for technology companies"
+  }
+}

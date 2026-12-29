@@ -1,0 +1,89 @@
+# What Laura sees in Pages CMS (app.pagescms.org). Every field here is a piece of text on the site.
+media: false
+settings:
+  config: false
+content:
+  - name: site
+    label: Website text
+    type: file
+    path: content/site.json
+    format: json
+    operations: false
+    fields:
+      - name: top
+        label: Top of the page
+        type: object
+        fields:
+          - { name: headline, label: Headline, type: string, required: true, options: { maxlength: 90 } }
+          - { name: name, label: Name beside the logo, type: string, required: true, options: { maxlength: 24 } }
+          - { name: menu, label: Link at the top right, description: Jumps down to the contact section., type: string, required: true, options: { maxlength: 12 } }
+      - name: intro
+        label: Introduction
+        type: object
+        fields:
+          - { name: lead, label: Large text, type: text, required: true }
+          - { name: about, label: Smaller text, description: Press Enter to start a new paragraph., type: text }
+      - name: expertise
+        label: Expertise
+        type: object
+        fields:
+          - { name: title, label: Section title, type: string, required: true }
+          - name: items
+            label: Areas of expertise
+            description: Add, remove or drag to reorder.
+            type: object
+            required: true
+            list:
+              min: 1
+              collapsible: { collapsed: true, summary: "{fields.name}" }
+            fields:
+              - { name: name, label: Name, type: string, required: true }
+              - { name: description, label: Description, type: text, required: true }
+      - name: experience
+        label: Leadership experience
+        type: object
+        fields:
+          - { name: title, label: Section title, type: string, required: true }
+          - name: items
+            label: Companies
+            description: Add, remove or drag to reorder.
+            type: object
+            required: true
+            list:
+              min: 1
+              collapsible: { collapsed: true, summary: "{fields.company}" }
+            fields:
+              - { name: company, label: Company, type: string, required: true }
+              - { name: role, label: Job title, type: string, required: true }
+      - name: contact
+        label: Contact
+        type: object
+        fields:
+          - { name: title, label: Section title, type: string, required: true }
+          - name: email
+            label: Email address
+            description: Both buttons use this address.
+            type: string
+            required: true
+            pattern: { regex: '^[^\s@]+@[^\s@]+\.[^\s@]+$', message: "Enter a full email address, like name@example.com" }
+          - { name: email_button, label: Email button, type: string, required: true, options: { maxlength: 24 } }
+          - { name: copy_button, label: Copy button, type: string, required: true, options: { maxlength: 24 } }
+          - { name: copied, label: Message after copying, description: The email address appears after this., type: string, options: { maxlength: 30 } }
+          - { name: linkedin_text, label: LinkedIn link text, type: string }
+          - name: linkedin_url
+            label: LinkedIn address
+            description: Leave this empty to hide the link.
+            type: string
+            pattern: { regex: '^https://\S+$', message: "The address must start with https://" }
+      - name: bottom
+        label: Bottom of the page
+        type: object
+        fields:
+          - { name: note, label: Trademark note, description: Small italic text. Leave it empty to hide it., type: text }
+          - { name: company, label: Company name, type: string, required: true }
+      - name: search
+        label: Google and link previews
+        type: object
+        fields:
+          - { name: title, label: Page title, description: Shown in the browser tab and in Google results., type: string, required: true, options: { maxlength: 70 } }
+          - { name: description, label: Short description, description: May appear under the title in Google and when someone shares the link., type: text, options: { maxlength: 160 } }
